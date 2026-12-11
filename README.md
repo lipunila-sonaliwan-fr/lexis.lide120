@@ -1,9 +1,10 @@
 ```
-   _._
- o|- -|o This file is licensed under GNU GPL 2.0 international license.
-  ( l )  To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
-    =    Author: jean-marc "jihem" quere 2026
+   _._   
+ o|- -|o This project is licensed under CC BY-NC-SA 4.0 international license.
+  ( l )  http://sonaliwan.fr - SIRET 13033319800013
+    =    Author: jean-marc "jihem" quere 2026          
 ```
+> L'usage commercial n'est pas couvert par cette licence, contactez **metalab (at) sonaliwan.fr**.
 
 [![lide120](ressources/lide120.png)](https://lipunila.sonaliwan.fr)
 # Numérisation avec le Canon CanoScan LiDE 120, sans pilote du fabricant
